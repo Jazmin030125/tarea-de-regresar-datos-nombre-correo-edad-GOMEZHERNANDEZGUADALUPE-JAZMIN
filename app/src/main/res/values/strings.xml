@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">TSDMH_7S11_P2P1_GHGJ</string>
+
+    <string name="p1t1">REGRESO DE ESTADOS </string>
+    <string name="p1l1">INGRESA SUS DATOS:</string>
+    <string name="p1h1">Nombres(s)</string>
+    <string name="p1h2">EDAD(s)</string>
+    <string name="p1h3">CORREO(s)</string>
+    <string name="p1btn1">PROCESANDO...</string>
+    <string name="p2t1">...INFORMACION...</string>
+    <string name="p2btn1">REGRESA INFO</string>
+    <string name="p2btn2">CANCELAR</string>
+
+</resources>
